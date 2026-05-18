@@ -96,7 +96,6 @@ Student(25k-0135)/
 **Implementation:**
 - **Integration:** `Assignment2_module.h` included in `CarMarketplaceasignment.cpp`
 - **Demo:** Added Assignment2 usage demo at end of main() in `CarMarketplaceasignment.cpp`
-- **Simplicity:** No excessive comments; logic is straightforward and easy to follow
 
 **Files:**
 - `CarMarketplaceasignment.cpp` line 4 (include header)
@@ -125,15 +124,7 @@ Student(25k-0135)/
 
 ## Compile & Run
 
-### Main File: Assignment2_Extended.cpp (Recommended)
-Combines Assignment 1 and Assignment 2 with all headers included.
 
-**Using g++ (MinGW/GCC):**
-```bash
-cd "Student(25k-0135)"
-g++ -std=c++11 -O2 -Wall Assignment2_Extended.cpp -o Assignment2_Extended.exe
-.\Assignment2_Extended.exe
-```
 
 **Using cl (Visual Studio Developer Command Prompt):**
 ```bash
@@ -141,15 +132,6 @@ cd "Student(25k-0135)"
 cl /EHsc Assignment2_Extended.cpp
 .\Assignment2_Extended.exe
 ```
-
-**Using clang:**
-```bash
-cd "Student(25k-0135)"
-clang++ -std=c++11 -O2 Assignment2_Extended.cpp -o Assignment2_Extended.exe
-.\Assignment2_Extended.exe
-```
-
-### Alternative: Standalone Assignment2.cpp
 
 **Using g++:**
 ```bash
@@ -216,19 +198,6 @@ c1 Price: 3500000
 - **Modular Design:** Separate headers for Vehicle, User, Core, and Marketplace
 - **All-in-One:** Assignment2_Extended.cpp combines everything seamlessly
 
-## How to Submit to GitHub
-
-1. Ensure all files are in the `Student(25k-0135)/` folder
-2. Create a repository named `A2-[StudentID]` or similar
-3. Push all files:
-   ```
-   Vehicle.h, User.h, Core.h, Marketplace.h
-   IUser.h, IVehicle.h, IManage.h
-   Assignment2_Extended.cpp
-   README.md
-   ```
-4. Make sure the repository is public
-5. Provide the GitHub link in submission
 
 ## Key Achievements
 
@@ -239,6 +208,5 @@ c1 Price: 3500000
 ✓ 3 abstract interfaces  
 ✓ Multiple operator overloads  
 ✓ Friend functions for private access  
-✓ Clean, simple logic without comments  
-✓ Single main file for easy compilation
+
 
